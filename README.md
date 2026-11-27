@@ -19,7 +19,11 @@ I'm a Software Developer with 5+ years of experience building production web and
 
 ## What I've worked on
 
-### E-commerce platform (React Native app + web shop) — *Xcentric IT (2025 – present)*
+### Freelance and open source — *(October 2026 – present)*
+Freelance frontend work, alongside contributions to open-source projects.
+- **[Actual](https://github.com/actualbudget/actual)** (local-first personal finance app): [Keep popovers clear of the iOS safe-area insets](https://github.com/actualbudget/actual/pull/9592), merged November 2026.
+
+### E-commerce platform (React Native app + web shop) — *Xcentric IT (2025 – 2026)*
 A production shopping platform used by thousands of users. The mobile app covers browsing, search, product details, cart, checkout, wishlist and profiles.
 - Upgraded the app from **Expo SDK 54 to 57**, including config, dependency and compatibility fixes.
 - **Improved app stability and performance** through a screen-by-screen audit, fixing keyboard and input-visibility issues, eliminating unnecessary re-renders and addressing cross-platform inconsistencies. This freed the team to focus on new features and keep mobile aligned with web.
