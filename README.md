@@ -4,7 +4,7 @@
 
 I'm a Software Developer with 5+ years of experience building production web and mobile applications, primarily with **React** and **React Native**. I've worked across e-commerce, marketplaces, SaaS and business platforms, contributing to everything from new features and architecture to performance improvements and production stability. I've built apps from scratch and worked in large existing codebases.
 
-[LinkedIn](https://www.linkedin.com/in/nikola-krtinic-563b72167) · [nikola.krtinic.developer@gmail.com](mailto:nikola.krtinic.developer@gmail.com)
+[Portfolio](https://nikola-krtinic.vercel.app) · [LinkedIn](https://www.linkedin.com/in/nikola-krtinic-563b72167) · [nikola.krtinic.developer@gmail.com](mailto:nikola.krtinic.developer@gmail.com)
 
 ---
 
