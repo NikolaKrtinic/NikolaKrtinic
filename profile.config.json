@@ -1,0 +1,12 @@
+{
+  "username": "NikolaKrtinic",
+  "readme": "README.md",
+  "projects": {
+    "allowlist": []
+  },
+  "contributions": {
+    "limit": 5,
+    "includeOwnRepos": false,
+    "excludeRepos": []
+  }
+}

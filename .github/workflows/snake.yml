@@ -1,0 +1,51 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "41 0 * * *" # daily, 00:41 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+
+permissions:
+  contents: write # push the generated SVGs to the output branch
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=#4f6d8f&color_dots=#ebeae4,#cdd6e0,#a3b5c9,#7a93b0,#4f6d8f
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#8ea8c6&color_dots=#1b1f25,#26313e,#38495d,#5a7593,#8ea8c6
+
+      - name: Publish to output branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth=1 origin output || true
+
+          git switch --orphan output-next
+          cp dist/github-snake.svg dist/github-snake-dark.svg .
+          git add github-snake.svg github-snake-dark.svg
+          git commit --quiet -m "chore: update contribution snake"
+
+          if git rev-parse --verify --quiet origin/output >/dev/null \
+            && git diff --quiet origin/output HEAD; then
+            echo "Snake unchanged; nothing to publish."
+            exit 0
+          fi
+          git push --force origin HEAD:output
