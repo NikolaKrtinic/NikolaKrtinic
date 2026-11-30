@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Nikola Krtinic — Software Developer. Building for web & mobile. React / React Native. Open to opportunities." src="assets/banner-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NikolaKrtinic/NikolaKrtinic/main/assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NikolaKrtinic/NikolaKrtinic/main/assets/banner-light.svg">
+  <img alt="Nikola Krtinic — Software Developer. Building for web & mobile. React / React Native. Open to opportunities." src="https://raw.githubusercontent.com/NikolaKrtinic/NikolaKrtinic/main/assets/banner-light.svg" width="100%">
 </picture>
 
 <br>
