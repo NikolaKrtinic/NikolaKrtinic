@@ -28,8 +28,8 @@ I work across the stack, with a particular interest in frontend architecture, mo
 **Primary**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,js,nodejs,nestjs&theme=dark">
-  <img alt="React, TypeScript, JavaScript, Node.js, NestJS" src="https://skillicons.dev/icons?i=react,ts,js,nodejs,nestjs&theme=light" height="48">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Cnodejs%2Cnestjs&theme=dark">
+  <img alt="React, TypeScript, JavaScript, Node.js, NestJS" src="https://skillicons.dev/icons?i=react%2Cts%2Cjs%2Cnodejs%2Cnestjs&theme=light" height="48">
 </picture>
 
 React · React Native · TypeScript · JavaScript · Expo · Node.js · NestJS
@@ -37,8 +37,8 @@ React · React Native · TypeScript · JavaScript · Expo · Node.js · NestJS
 **Also worked with**
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular,vue,redux,express,mysql,git,figma&theme=dark">
-  <img alt="Angular, Vue, Redux, Express, MySQL, Git, Figma" src="https://skillicons.dev/icons?i=angular,vue,redux,express,mysql,git,figma&theme=light" height="30">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular%2Cvue%2Credux%2Cexpress%2Cmysql%2Cgit%2Cfigma&theme=dark">
+  <img alt="Angular, Vue, Redux, Express, MySQL, Git, Figma" src="https://skillicons.dev/icons?i=angular%2Cvue%2Credux%2Cexpress%2Cmysql%2Cgit%2Cfigma&theme=light" height="30">
 </picture>
 
 <sub>Angular · Vue · Redux · Zustand · TanStack Query · Express · MySQL · Git · Figma</sub>
