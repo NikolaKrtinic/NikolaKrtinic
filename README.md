@@ -87,6 +87,7 @@ Java Web Development certificate - FTN Informatika
 
 | Repository | Pull request | Merged |
 | :-- | :-- | :-- |
+| [actualbudget/actual](https://github.com/actualbudget/actual) | [Fix Android Back doing nothing on the first page](https://github.com/actualbudget/actual/pull/10066) | 21 Dec 2026 |
 | [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | [fix(client): don't repeat the title in the page title when block and challenge titles match](https://github.com/freeCodeCamp/freeCodeCamp/pull/71831) | 30 Nov 2026 |
 | [actualbudget/actual](https://github.com/actualbudget/actual) | [Keep popovers clear of the iOS safe-area insets](https://github.com/actualbudget/actual/pull/9592) | 19 Nov 2026 |
 <!-- AUTO:contributions:end -->
